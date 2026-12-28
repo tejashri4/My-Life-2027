@@ -1,7 +1,6 @@
 # My-Life-2027
 Rich Woman Energy Vision Board
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d470dffc-5b67-4942-b8d0-c8c6b3781b7b" />
-
 <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/005a0b21-316f-4829-9a7c-58d2e9a31e37" />
 
 I have Achieved My dream life at 1 march 2027
